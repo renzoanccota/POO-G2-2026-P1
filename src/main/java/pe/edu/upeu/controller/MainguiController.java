@@ -32,7 +32,7 @@ public class MainguiController {
     }
 
     class MenuItemListener{
-        // Adaptado: Ahora apunta a main_ciudadano.fxml y usa los nuevos títulos
+
         Map<String, String[]> menus=Map.of(
                 "menuItem1", new String[]{"/view/main_ciudadano.fxml", "Reg. Ciudadano", "T"},
                 "menuItem2", new String[]{"/view/main_ciudadano.fxml", "Consultar Padrón", "T"},
@@ -54,7 +54,7 @@ public class MainguiController {
 
         private void abrirTabPaneFXML(String fxmlPath, String tittle){
             try {
-                // Mantenemos tu lógica original de carga de FXML
+
                 FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource(fxmlPath));
                 Parent root = fxmlLoader.load();
                 ScrollPane scrollPane = new ScrollPane(root);
@@ -64,7 +64,7 @@ public class MainguiController {
                 tabPane.getTabs().clear();
                 tabPane.getTabs().add(newTab);
             } catch (IOException ex) {
-                // Si esto falla, verifica que el archivo se llame exactamente main_ciudadano.fxml en resources/view
+
                 throw new RuntimeException(ex);
             }
         }

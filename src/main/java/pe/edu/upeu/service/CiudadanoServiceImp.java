@@ -6,7 +6,7 @@ import java.util.List;
 
 public class CiudadanoServiceImp implements CiudadanoService {
 
-    // Conectamos con el repositorio de ciudadanos que ya tienes
+
     CiudadanoRepository cr = CiudadanoRepository.getInstace();
 
     private static CiudadanoService instance;
@@ -25,7 +25,7 @@ public class CiudadanoServiceImp implements CiudadanoService {
 
     @Override
     public List<Ciudadano> finAll() {
-        // Si no hay nada, cargamos los datos de prueba que pusiste en el Repositorio
+
         if (cr.finAll().isEmpty()) {
             cr.cargarDatos();
         }
