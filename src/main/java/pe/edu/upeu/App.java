@@ -5,10 +5,13 @@ import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
 import org.kordamp.bootstrapfx.BootstrapFX;
+import pe.edu.upeu.config.ConexionSQLite;
 
 public class App extends Application {
 
     public static void main(String[] args) {
+        ConexionSQLite con=new ConexionSQLite();
+        con.conectar();
         launch(args);
     }
 

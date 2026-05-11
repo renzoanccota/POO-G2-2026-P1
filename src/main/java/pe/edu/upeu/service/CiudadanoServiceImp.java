@@ -6,7 +6,6 @@ import java.util.List;
 
 public class CiudadanoServiceImp implements CiudadanoService {
 
-
     CiudadanoRepository cr = CiudadanoRepository.getInstace();
 
     private static CiudadanoService instance;
@@ -25,20 +24,16 @@ public class CiudadanoServiceImp implements CiudadanoService {
 
     @Override
     public List<Ciudadano> finAll() {
-
-        if (cr.finAll().isEmpty()) {
-            cr.cargarDatos();
-        }
         return cr.finAll();
     }
 
     @Override
-    public void update(Ciudadano c, int index) {
-        cr.update(c, index);
+    public void update(Ciudadano c, String curp) {
+        cr.update(c, curp);
     }
 
     @Override
-    public void delete(int index) {
-        cr.delete(index);
+    public void delete(String curp) {
+        cr.delete(curp);
     }
 }
