@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="pe.edu.upeu.controller.CiudadanoController" style="-fx-background-color: #f0f0f0;">
+    <children>
+        <VBox spacing="10.0" AnchorPane.bottomAnchor="10.0" AnchorPane.leftAnchor="10.0" AnchorPane.rightAnchor="10.0" AnchorPane.topAnchor="10.0">
+            <children>
+
+                <!-- HEADER -->
+                <HBox alignment="CENTER_LEFT" spacing="10.0" style="-fx-background-color: #bdbdbd; -fx-padding: 8; -fx-background-radius: 5;">
+                    <children>
+                        <Label text="Gestión de Ciudadanos (Padrón)" textFill="#2e7d32" style="-fx-font-weight: bold; -fx-font-size: 13;">
+                        </Label>
+                        <HBox HBox.hgrow="ALWAYS" />
+                        <Label text="Buscar:" />
+                        <TextField fx:id="txtBuscar" prefWidth="180.0" />
+                    </children>
+                </HBox>
+
+                <!-- BODY -->
+                <HBox spacing="10.0" VBox.vgrow="ALWAYS">
+                    <children>
+
+                        <!-- FORMULARIO -->
+                        <VBox spacing="8.0" style="-fx-background-color: #e0e0e0; -fx-padding: 10; -fx-background-radius: 5;" prefWidth="280.0">
+                            <children>
+                                <Label text="DATOS DEL CIUDADANO" style="-fx-font-weight: bold; -fx-font-size: 12; -fx-text-fill: #424242;" maxWidth="1.7976931348623157E308" alignment="CENTER" />
+
+                                <Label text="CURP:" />
+                                <TextField fx:id="txtCurp" maxWidth="1.7976931348623157E308" />
+
+                                <Label text="Nombre Completo:" />
+                                <TextField fx:id="txtNombre" maxWidth="1.7976931348623157E308" />
+
+                                <Label text="F. Nacimiento:" />
+                                <TextField fx:id="txtFechaNac" maxWidth="1.7976931348623157E308" />
+
+                                <Label text="Domicilio:" />
+                                <TextField fx:id="txtDomicilio" maxWidth="1.7976931348623157E308" />
+
+                                <Label text="Estado Civil:" />
+                                <TextField fx:id="txtEstadoCivil" maxWidth="1.7976931348623157E308" />
+
+                                <!-- BOTONES -->
+                                <HBox spacing="5.0">
+                                    <children>
+                                        <Button fx:id="btnGuardar" text="Guardar" maxWidth="1.7976931348623157E308" HBox.hgrow="ALWAYS" style="-fx-background-color: #616161; -fx-text-fill: white;" />
+                                        <Button fx:id="btnActualizar" text="Actualizar" maxWidth="1.7976931348623157E308" HBox.hgrow="ALWAYS" style="-fx-background-color: #757575; -fx-text-fill: white;" />
+                                    </children>
+                                </HBox>
+                                <HBox spacing="5.0">
+                                    <children>
+                                        <Button fx:id="btnLimpiar" text="Limpiar" maxWidth="1.7976931348623157E308" HBox.hgrow="ALWAYS" style="-fx-background-color: #9e9e9e; -fx-text-fill: white;" />
+                                        <Button fx:id="btnEliminar" text="Eliminar" maxWidth="1.7976931348623157E308" HBox.hgrow="ALWAYS" style="-fx-background-color: #b71c1c; -fx-text-fill: white;" />
+                                    </children>
+                                </HBox>
+                            </children>
+                        </VBox>
+
+                        <!-- TABLA -->
+                        <TableView fx:id="regCiudadanoTabla" HBox.hgrow="ALWAYS" VBox.vgrow="ALWAYS" style="-fx-background-color: #bdbdbd;">
+                        </TableView>
+
+                    </children>
+                </HBox>
+
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>
