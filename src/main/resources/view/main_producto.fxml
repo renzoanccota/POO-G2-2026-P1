@@ -3,7 +3,7 @@
 <?import javafx.scene.layout.*?>
 
 <VBox spacing="10" style="-fx-padding: 20;" xmlns:fx="http://javafx.com/fxml"
-      fx:controller="pe.edu.upeu.sysventas.controller.ProductoController">
+      fx:controller="pe.edu.upeu.controller.ProductoController">
 
     <Label text="Gestión de Productos (Polos)" style="-fx-font-size: 18; -fx-font-weight: bold;"/>
 
@@ -12,12 +12,12 @@
         <TextField fx:id="txtIdProducto" promptText="Ej: P01" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
 
         <Label text="Nombre:" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
-        <TextField fx:id="txtNombre" promptText="Ej: Polo Básico" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+        <TextField fx:id="txtNombre" promptText="Ej: Polo Basico" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
 
         <Label text="Precio Unitario:" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
         <TextField fx:id="txtPreUnitario" promptText="Ej: 25.00" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
 
-        <Label text="% Utilidad:" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+        <Label text="Porc. Utilidad:" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
         <TextField fx:id="txtPorceUtil" promptText="Ej: 0.20" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
 
         <Label text="Talla:" GridPane.columnIndex="0" GridPane.rowIndex="4"/>
@@ -29,7 +29,7 @@
         <Label text="Stock:" GridPane.columnIndex="0" GridPane.rowIndex="6"/>
         <TextField fx:id="txtStock" promptText="Ej: 50" GridPane.columnIndex="1" GridPane.rowIndex="6"/>
 
-        <Label text="Categoría:" GridPane.columnIndex="0" GridPane.rowIndex="7"/>
+        <Label text="Categoria:" GridPane.columnIndex="0" GridPane.rowIndex="7"/>
         <ComboBox fx:id="cmbCategoria" prefWidth="200" GridPane.columnIndex="1" GridPane.rowIndex="7"/>
     </GridPane>
 
@@ -44,11 +44,11 @@
             <TableColumn fx:id="colIdProducto" text="ID" prefWidth="70"/>
             <TableColumn fx:id="colNombre" text="Nombre" prefWidth="150"/>
             <TableColumn fx:id="colPreUnitario" text="Precio" prefWidth="80"/>
-            <TableColumn fx:id="colPorceUtil" text="% Util." prefWidth="70"/>
+            <TableColumn fx:id="colPorceUtil" text="Porc. Util." prefWidth="70"/>
             <TableColumn fx:id="colTalla" text="Talla" prefWidth="60"/>
             <TableColumn fx:id="colColor" text="Color" prefWidth="80"/>
             <TableColumn fx:id="colStock" text="Stock" prefWidth="60"/>
-            <TableColumn fx:id="colCategoria" text="Categoría" prefWidth="100"/>
+            <TableColumn fx:id="colCategoria" text="Categoria" prefWidth="100"/>
         </columns>
     </TableView>
 </VBox>

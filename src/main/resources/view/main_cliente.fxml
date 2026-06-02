@@ -3,7 +3,7 @@
 <?import javafx.scene.layout.*?>
 
 <VBox spacing="10" style="-fx-padding: 20;" xmlns:fx="http://javafx.com/fxml"
-      fx:controller="pe.edu.upeu.sysventas.controller.ClienteController">
+      fx:controller="pe.edu.upeu.controller.ClienteController">
 
     <Label text="Gestión de Clientes" style="-fx-font-size: 18; -fx-font-weight: bold;"/>
 
